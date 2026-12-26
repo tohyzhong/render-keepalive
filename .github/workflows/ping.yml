@@ -8,4 +8,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Ping health endpoint
-        run: curl -fsS --max-time 90 https://discord-music-bot-0lmp.onrender.com/healthz
+        run: curl -fsS --max-time 90 https://discord-music-bot-sg.onrender.com/healthz
